@@ -76,4 +76,5 @@ jobs:
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "${{ github.ref_name }}" release\* --draft --title "Conflict Guard ${{ github.ref_name }}" --notes "See CHANGELOG.md. Check downloads with SHA256SUMS.txt or: gh attestation verify <file> --repo ${{ github.repository }}"
+        run: |
+          gh release create "${{ github.ref_name }}" release\* --draft --title "Conflict Guard ${{ github.ref_name }}" --notes "See CHANGELOG.md. Check downloads with SHA256SUMS.txt or: gh attestation verify <file> --repo ${{ github.repository }}"
