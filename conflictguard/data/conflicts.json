@@ -1,0 +1,1339 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-03",
+  "notes": "Every conflict here is backed by at least one linked source. Process names are used for live detection; install patterns for 'installed but not running'. See docs/conflict-database.md to contribute.",
+  "products": {
+    "icue": {
+      "name": "Corsair iCUE",
+      "vendor": "Corsair",
+      "categories": [
+        "rgb",
+        "fan_control",
+        "monitoring"
+      ],
+      "process_names": [
+        "iCUE.exe"
+      ],
+      "install_patterns": [
+        "icue"
+      ],
+      "service_patterns": [
+        "corsair"
+      ],
+      "closable": true,
+      "controls_cooling": true
+    },
+    "armoury_crate": {
+      "name": "ASUS Armoury Crate",
+      "vendor": "ASUS",
+      "categories": [
+        "rgb",
+        "fan_control"
+      ],
+      "process_names": [
+        "ArmouryCrate.exe"
+      ],
+      "install_patterns": [
+        "armoury crate",
+        "armourycrate"
+      ],
+      "service_patterns": [
+        "armoury crate",
+        "armourycrate"
+      ],
+      "closable": true,
+      "controls_cooling": true
+    },
+    "asus_aura": {
+      "name": "ASUS Aura lighting service",
+      "vendor": "ASUS",
+      "categories": [
+        "rgb"
+      ],
+      "process_names": [
+        "LightingService.exe"
+      ],
+      "install_patterns": [
+        "aura service",
+        "aura sdk",
+        "asus aura",
+        "lightingservice",
+        "aura lighting effect"
+      ],
+      "service_patterns": [
+        "lightingservice",
+        "aura"
+      ],
+      "closable": false,
+      "controls_cooling": false,
+      "note": "Runs as a Windows service. Conflict Guard never stops services; it shows you how to disable it instead."
+    },
+    "openrgb": {
+      "name": "OpenRGB",
+      "vendor": "OpenRGB project",
+      "categories": [
+        "rgb"
+      ],
+      "process_names": [
+        "OpenRGB.exe"
+      ],
+      "install_patterns": [
+        "openrgb"
+      ],
+      "service_patterns": [],
+      "closable": true,
+      "controls_cooling": false
+    },
+    "signalrgb": {
+      "name": "SignalRGB",
+      "vendor": "WhirlwindFX",
+      "categories": [
+        "rgb"
+      ],
+      "process_names": [
+        "SignalRgb.exe"
+      ],
+      "install_patterns": [
+        "signalrgb"
+      ],
+      "service_patterns": [
+        "signalrgb"
+      ],
+      "closable": true,
+      "controls_cooling": false
+    },
+    "nzxt_cam": {
+      "name": "NZXT CAM",
+      "vendor": "NZXT",
+      "categories": [
+        "rgb",
+        "fan_control",
+        "monitoring"
+      ],
+      "process_names": [
+        "NZXT CAM.exe"
+      ],
+      "install_patterns": [
+        "nzxt cam"
+      ],
+      "service_patterns": [
+        "nzxt"
+      ],
+      "closable": true,
+      "controls_cooling": true
+    },
+    "hwinfo": {
+      "name": "HWiNFO",
+      "vendor": "REALiX",
+      "categories": [
+        "monitoring"
+      ],
+      "process_names": [
+        "HWiNFO64.exe",
+        "HWiNFO32.exe"
+      ],
+      "install_patterns": [
+        "hwinfo"
+      ],
+      "service_patterns": [],
+      "closable": true,
+      "controls_cooling": false
+    },
+    "razer_synapse": {
+      "name": "Razer Synapse / Chroma",
+      "vendor": "Razer",
+      "categories": [
+        "rgb",
+        "peripherals"
+      ],
+      "process_names": [
+        "RazerAppEngine.exe"
+      ],
+      "install_patterns": [
+        "razer synapse",
+        "razer chroma"
+      ],
+      "service_patterns": [
+        "razer"
+      ],
+      "closable": true,
+      "controls_cooling": false
+    },
+    "logitech_ghub": {
+      "name": "Logitech G HUB / Gaming Software",
+      "vendor": "Logitech",
+      "categories": [
+        "rgb",
+        "peripherals"
+      ],
+      "process_names": [
+        "lghub.exe"
+      ],
+      "install_patterns": [
+        "logitech g hub",
+        "logitech gaming software",
+        "lghub"
+      ],
+      "service_patterns": [
+        "lghub"
+      ],
+      "closable": true,
+      "controls_cooling": false
+    },
+    "steelseries_gg": {
+      "name": "SteelSeries GG / Engine",
+      "vendor": "SteelSeries",
+      "categories": [
+        "rgb",
+        "peripherals"
+      ],
+      "process_names": [
+        "SteelSeriesGG.exe"
+      ],
+      "install_patterns": [
+        "steelseries gg",
+        "steelseries engine"
+      ],
+      "service_patterns": [
+        "steelseries"
+      ],
+      "closable": true,
+      "controls_cooling": false
+    },
+    "msi_center": {
+      "name": "MSI Center / Mystic Light",
+      "vendor": "MSI",
+      "categories": [
+        "rgb",
+        "fan_control"
+      ],
+      "process_names": [],
+      "install_patterns": [
+        "msi center",
+        "mystic light"
+      ],
+      "service_patterns": [],
+      "closable": false,
+      "controls_cooling": true,
+      "note": "Process names vary between versions, so Conflict Guard detects it by its installed name and won't close it automatically."
+    },
+    "gigabyte_rgb": {
+      "name": "Gigabyte RGB Fusion / Control Center",
+      "vendor": "Gigabyte",
+      "categories": [
+        "rgb",
+        "fan_control"
+      ],
+      "process_names": [],
+      "install_patterns": [
+        "rgb fusion",
+        "gigabyte control center"
+      ],
+      "service_patterns": [],
+      "closable": false,
+      "controls_cooling": true,
+      "note": "Detected by installed name only; not closed automatically."
+    },
+    "asrock_polychrome": {
+      "name": "ASRock Polychrome RGB",
+      "vendor": "ASRock",
+      "categories": [
+        "rgb"
+      ],
+      "process_names": [],
+      "install_patterns": [
+        "polychrome",
+        "asrock rgb"
+      ],
+      "service_patterns": [
+        "polychrome"
+      ],
+      "closable": false,
+      "controls_cooling": false,
+      "note": "Detected by installed name only."
+    },
+    "coolermaster_masterplus": {
+      "name": "Cooler Master MasterPlus+",
+      "vendor": "Cooler Master",
+      "categories": [
+        "rgb",
+        "fan_control"
+      ],
+      "process_names": [],
+      "install_patterns": [
+        "masterplus"
+      ],
+      "service_patterns": [],
+      "closable": false,
+      "controls_cooling": true,
+      "note": "Detected by installed name only."
+    },
+    "alienware_cc": {
+      "name": "Alienware Command Center",
+      "vendor": "Dell",
+      "categories": [
+        "rgb",
+        "fan_control"
+      ],
+      "process_names": [],
+      "install_patterns": [
+        "alienware command center"
+      ],
+      "service_patterns": [],
+      "closable": false,
+      "controls_cooling": true,
+      "note": "Detected by installed name only."
+    },
+    "jacknet_rgb": {
+      "name": "JackNet RGB Sync",
+      "vendor": "JackNet",
+      "categories": [
+        "rgb"
+      ],
+      "process_names": [],
+      "install_patterns": [
+        "jacknet"
+      ],
+      "service_patterns": [],
+      "closable": false,
+      "controls_cooling": false,
+      "note": "Detected by installed name only."
+    },
+    "lconnect": {
+      "name": "Lian Li L-Connect",
+      "vendor": "Lian Li",
+      "categories": [
+        "rgb",
+        "fan_control"
+      ],
+      "process_names": [
+        "L-Connect 3.exe"
+      ],
+      "install_patterns": [
+        "l-connect"
+      ],
+      "service_patterns": [],
+      "closable": true,
+      "controls_cooling": true
+    },
+    "vmware": {
+      "name": "VMware Workstation / Player",
+      "vendor": "Broadcom",
+      "categories": [
+        "virtual_machine"
+      ],
+      "process_names": [],
+      "install_patterns": [
+        "vmware workstation",
+        "vmware player"
+      ],
+      "service_patterns": [],
+      "closable": false,
+      "controls_cooling": false,
+      "note": "Never closed by Conflict Guard."
+    },
+    "virtualbox": {
+      "name": "Oracle VirtualBox",
+      "vendor": "Oracle",
+      "categories": [
+        "virtual_machine"
+      ],
+      "process_names": [],
+      "install_patterns": [
+        "virtualbox"
+      ],
+      "service_patterns": [],
+      "closable": false,
+      "controls_cooling": false,
+      "note": "Never closed by Conflict Guard."
+    }
+  },
+  "conflicts": [
+    {
+      "id": "alienware_cc-icue",
+      "products": [
+        "icue",
+        "alienware_cc"
+      ],
+      "title": "Corsair iCUE and Alienware Command Center",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need Alienware Command Center, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running Alienware Command Center and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "armoury_crate-icue",
+      "products": [
+        "icue",
+        "armoury_crate"
+      ],
+      "title": "Corsair iCUE and ASUS Armoury Crate",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need ASUS Armoury Crate, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running ASUS Armoury Crate and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "armoury_crate-openrgb",
+      "products": [
+        "openrgb",
+        "armoury_crate"
+      ],
+      "title": "OpenRGB and ASUS Armoury Crate",
+      "mechanism": "OpenRGB talks to RAM and motherboard lighting over the SMBus. Other RGB applications and their background services can block that access (OpenRGB FAQ).",
+      "symptoms": [
+        "OpenRGB not detecting RAM or motherboard lighting",
+        "Colours set in OpenRGB being overwritten"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Disable or uninstall ASUS Armoury Crate, including its background services (OpenRGB's advice)."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "OpenRGB Frequently Asked Questions: OpenRGB won't detect my RAM or Motherboard",
+          "publisher": "OpenRGB wiki",
+          "type": "vendor",
+          "url": "https://openrgb-wiki.readthedocs.io/en/latest/Frequently-Asked-Questions/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "armoury_crate-signalrgb",
+      "products": [
+        "signalrgb",
+        "armoury_crate"
+      ],
+      "title": "SignalRGB and ASUS Armoury Crate",
+      "mechanism": "RGB software requests direct access to a device's lighting controller. When two programs claim the same device, one wins and the other is blocked (SignalRGB documentation).",
+      "symptoms": [
+        "Devices not lighting up",
+        "Flickering or rapidly changing colours",
+        "Devices showing the wrong colours",
+        "SignalRGB not detecting devices"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Close ASUS Armoury Crate before using SignalRGB.",
+        "For regular SignalRGB use, uninstall ASUS Armoury Crate or stop it launching at startup.",
+        "Its background service keeps running after the window is closed, so it must be stopped or disabled too."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Conflicting Programs",
+          "publisher": "SignalRGB documentation",
+          "type": "vendor",
+          "url": "https://docs.signalrgb.com/troubleshooting/software-conflicts/conflicting-programs/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "asrock_polychrome-icue",
+      "products": [
+        "icue",
+        "asrock_polychrome"
+      ],
+      "title": "Corsair iCUE and ASRock Polychrome RGB",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need ASRock Polychrome RGB, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running ASRock Polychrome RGB and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "asrock_polychrome-signalrgb",
+      "products": [
+        "signalrgb",
+        "asrock_polychrome"
+      ],
+      "title": "SignalRGB and ASRock Polychrome RGB",
+      "mechanism": "RGB software requests direct access to a device's lighting controller. When two programs claim the same device, one wins and the other is blocked (SignalRGB documentation).",
+      "symptoms": [
+        "Devices not lighting up",
+        "Flickering or rapidly changing colours",
+        "Devices showing the wrong colours",
+        "SignalRGB not detecting devices"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Close ASRock Polychrome RGB before using SignalRGB.",
+        "For regular SignalRGB use, uninstall ASRock Polychrome RGB or stop it launching at startup.",
+        "Its background service keeps running after the window is closed, so it must be stopped or disabled too."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Conflicting Programs",
+          "publisher": "SignalRGB documentation",
+          "type": "vendor",
+          "url": "https://docs.signalrgb.com/troubleshooting/software-conflicts/conflicting-programs/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "asus_aura-icue",
+      "products": [
+        "icue",
+        "asus_aura"
+      ],
+      "title": "Corsair iCUE and ASUS Aura lighting service",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need ASUS Aura lighting service, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running ASUS Aura lighting service and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "asus_aura-openrgb",
+      "products": [
+        "openrgb",
+        "asus_aura"
+      ],
+      "title": "OpenRGB and ASUS Aura lighting service",
+      "mechanism": "OpenRGB talks to RAM and motherboard lighting over the SMBus. Other RGB applications and their background services can block that access (OpenRGB FAQ).",
+      "symptoms": [
+        "OpenRGB not detecting RAM or motherboard lighting",
+        "Colours set in OpenRGB being overwritten"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Disable or uninstall ASUS Aura lighting service, including its background services (OpenRGB's advice)."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "OpenRGB Frequently Asked Questions: OpenRGB won't detect my RAM or Motherboard",
+          "publisher": "OpenRGB wiki",
+          "type": "vendor",
+          "url": "https://openrgb-wiki.readthedocs.io/en/latest/Frequently-Asked-Questions/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "asus_aura-signalrgb",
+      "products": [
+        "signalrgb",
+        "asus_aura"
+      ],
+      "title": "SignalRGB and ASUS Aura lighting service",
+      "mechanism": "RGB software requests direct access to a device's lighting controller. When two programs claim the same device, one wins and the other is blocked (SignalRGB documentation).",
+      "symptoms": [
+        "Devices not lighting up",
+        "Flickering or rapidly changing colours",
+        "Devices showing the wrong colours",
+        "SignalRGB not detecting devices"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Close ASUS Aura lighting service before using SignalRGB.",
+        "For regular SignalRGB use, uninstall ASUS Aura lighting service or stop it launching at startup.",
+        "Its background service keeps running after the window is closed, so it must be stopped or disabled too."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Conflicting Programs",
+          "publisher": "SignalRGB documentation",
+          "type": "vendor",
+          "url": "https://docs.signalrgb.com/troubleshooting/software-conflicts/conflicting-programs/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "coolermaster_masterplus-icue",
+      "products": [
+        "icue",
+        "coolermaster_masterplus"
+      ],
+      "title": "Corsair iCUE and Cooler Master MasterPlus+",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need Cooler Master MasterPlus+, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running Cooler Master MasterPlus+ and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "coolermaster_masterplus-signalrgb",
+      "products": [
+        "signalrgb",
+        "coolermaster_masterplus"
+      ],
+      "title": "SignalRGB and Cooler Master MasterPlus+",
+      "mechanism": "RGB software requests direct access to a device's lighting controller. When two programs claim the same device, one wins and the other is blocked (SignalRGB documentation).",
+      "symptoms": [
+        "Devices not lighting up",
+        "Flickering or rapidly changing colours",
+        "Devices showing the wrong colours",
+        "SignalRGB not detecting devices"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Close Cooler Master MasterPlus+ before using SignalRGB.",
+        "For regular SignalRGB use, uninstall Cooler Master MasterPlus+ or stop it launching at startup."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Conflicting Programs",
+          "publisher": "SignalRGB documentation",
+          "type": "vendor",
+          "url": "https://docs.signalrgb.com/troubleshooting/software-conflicts/conflicting-programs/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "gigabyte_rgb-icue",
+      "products": [
+        "icue",
+        "gigabyte_rgb"
+      ],
+      "title": "Corsair iCUE and Gigabyte RGB Fusion / Control Center",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need Gigabyte RGB Fusion / Control Center, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running Gigabyte RGB Fusion / Control Center and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "gigabyte_rgb-openrgb",
+      "products": [
+        "openrgb",
+        "gigabyte_rgb"
+      ],
+      "title": "OpenRGB and Gigabyte RGB Fusion / Control Center",
+      "mechanism": "OpenRGB talks to RAM and motherboard lighting over the SMBus. Other RGB applications and their background services can block that access (OpenRGB FAQ).",
+      "symptoms": [
+        "OpenRGB not detecting RAM or motherboard lighting",
+        "Colours set in OpenRGB being overwritten"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Disable or uninstall Gigabyte RGB Fusion / Control Center, including its background services (OpenRGB's advice)."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "OpenRGB Frequently Asked Questions: OpenRGB won't detect my RAM or Motherboard",
+          "publisher": "OpenRGB wiki",
+          "type": "vendor",
+          "url": "https://openrgb-wiki.readthedocs.io/en/latest/Frequently-Asked-Questions/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "gigabyte_rgb-signalrgb",
+      "products": [
+        "signalrgb",
+        "gigabyte_rgb"
+      ],
+      "title": "SignalRGB and Gigabyte RGB Fusion / Control Center",
+      "mechanism": "RGB software requests direct access to a device's lighting controller. When two programs claim the same device, one wins and the other is blocked (SignalRGB documentation).",
+      "symptoms": [
+        "Devices not lighting up",
+        "Flickering or rapidly changing colours",
+        "Devices showing the wrong colours",
+        "SignalRGB not detecting devices"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Close Gigabyte RGB Fusion / Control Center before using SignalRGB.",
+        "For regular SignalRGB use, uninstall Gigabyte RGB Fusion / Control Center or stop it launching at startup.",
+        "Its background service keeps running after the window is closed, so it must be stopped or disabled too."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Conflicting Programs",
+          "publisher": "SignalRGB documentation",
+          "type": "vendor",
+          "url": "https://docs.signalrgb.com/troubleshooting/software-conflicts/conflicting-programs/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "hwinfo-icue",
+      "products": [
+        "hwinfo",
+        "icue"
+      ],
+      "title": "HWiNFO and Corsair iCUE",
+      "mechanism": "iCUE doesn't coordinate hardware access with other monitoring tools, so HWiNFO reading Corsair devices (coolers, fan controllers, some RAM) can collide with iCUE.",
+      "symptoms": [
+        "Corsair fans or lights flashing off and on",
+        "Fans ramping or disappearing from iCUE",
+        "Wrong or missing sensor readings"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "In HWiNFO, open Settings > Safety and untick 'Corsair Link and Asetek Support', or exclude the Corsair devices from monitoring.",
+        "Or don't run HWiNFO while iCUE is running."
+      ],
+      "evidence": "developer_forum",
+      "sources": [
+        {
+          "title": "HWINFO64 and Corsair iCue (statement from the HWiNFO developer)",
+          "publisher": "HWiNFO forum",
+          "type": "developer-forum",
+          "url": "https://www.hwinfo.com/forum/threads/hwinfo64-and-corsair-icue.8798/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "Corsair Link doesn't work with HWiNFO64 (workaround: disable Corsair Link and Asetek support)",
+          "publisher": "Corsair community forum",
+          "type": "community-forum",
+          "url": "https://forum.corsair.com/forums/topic/138062-corsair-link-doesnt-work-with-hwinfo64/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "icue-jacknet_rgb",
+      "products": [
+        "icue",
+        "jacknet_rgb"
+      ],
+      "title": "Corsair iCUE and JackNet RGB Sync",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need JackNet RGB Sync, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running JackNet RGB Sync and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "icue-logitech_ghub",
+      "products": [
+        "icue",
+        "logitech_ghub"
+      ],
+      "title": "Corsair iCUE and Logitech G HUB / Gaming Software",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need Logitech G HUB / Gaming Software, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running Logitech G HUB / Gaming Software and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "icue-msi_center",
+      "products": [
+        "icue",
+        "msi_center"
+      ],
+      "title": "Corsair iCUE and MSI Center / Mystic Light",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need MSI Center / Mystic Light, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running MSI Center / Mystic Light and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "icue-nzxt_cam",
+      "products": [
+        "icue",
+        "nzxt_cam"
+      ],
+      "title": "Corsair iCUE and NZXT CAM",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need NZXT CAM, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running NZXT CAM and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "icue-openrgb",
+      "products": [
+        "icue",
+        "openrgb"
+      ],
+      "title": "Corsair iCUE and OpenRGB",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need OpenRGB, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running OpenRGB and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "OpenRGB Frequently Asked Questions: OpenRGB won't detect my RAM or Motherboard",
+          "publisher": "OpenRGB wiki",
+          "type": "vendor",
+          "url": "https://openrgb-wiki.readthedocs.io/en/latest/Frequently-Asked-Questions/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "icue-razer_synapse",
+      "products": [
+        "icue",
+        "razer_synapse"
+      ],
+      "title": "Corsair iCUE and Razer Synapse / Chroma",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need Razer Synapse / Chroma, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running Razer Synapse / Chroma and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "icue-signalrgb",
+      "products": [
+        "icue",
+        "signalrgb"
+      ],
+      "title": "Corsair iCUE and SignalRGB",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need SignalRGB, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running SignalRGB and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "Conflicting Programs",
+          "publisher": "SignalRGB documentation",
+          "type": "vendor",
+          "url": "https://docs.signalrgb.com/troubleshooting/software-conflicts/conflicting-programs/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "icue-steelseries_gg",
+      "products": [
+        "icue",
+        "steelseries_gg"
+      ],
+      "title": "Corsair iCUE and SteelSeries GG / Engine",
+      "mechanism": "Corsair lists this program as known to conflict with iCUE. Software that controls lighting, fans or peripherals needs direct access to the same hardware, and two of them at once can interfere.",
+      "symptoms": [
+        "iCUE not detecting devices or losing them",
+        "Lighting or fan settings not applying",
+        "Instability while both are running"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "If you no longer need SteelSeries GG / Engine, uninstall it (Corsair's recommendation).",
+        "Otherwise, avoid running SteelSeries GG / Engine and iCUE at the same time, and stop it starting with Windows."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "icue-virtualbox",
+      "products": [
+        "icue",
+        "virtualbox"
+      ],
+      "title": "Corsair iCUE and Oracle VirtualBox",
+      "mechanism": "Corsair lists virtual machine software as able to conflict with iCUE, without giving details.",
+      "symptoms": [
+        "iCUE issues while the virtual machine software is installed"
+      ],
+      "severity": "low",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Only relevant if you have iCUE problems. Corsair suggests uninstalling programs you no longer need."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "icue-vmware",
+      "products": [
+        "icue",
+        "vmware"
+      ],
+      "title": "Corsair iCUE and VMware Workstation / Player",
+      "mechanism": "Corsair lists virtual machine software as able to conflict with iCUE, without giving details.",
+      "symptoms": [
+        "iCUE issues while the virtual machine software is installed"
+      ],
+      "severity": "low",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Only relevant if you have iCUE problems. Corsair suggests uninstalling programs you no longer need."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "List of programs known to conflict with CORSAIR iCUE",
+          "publisher": "Corsair",
+          "type": "vendor",
+          "url": "https://www.corsair.com/explorer/gamer/accessories/list-of-programs-known-to-conflict-with-corsair-icue/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "logitech_ghub-signalrgb",
+      "products": [
+        "signalrgb",
+        "logitech_ghub"
+      ],
+      "title": "SignalRGB and Logitech G HUB / Gaming Software",
+      "mechanism": "RGB software requests direct access to a device's lighting controller. When two programs claim the same device, one wins and the other is blocked (SignalRGB documentation).",
+      "symptoms": [
+        "Devices not lighting up",
+        "Flickering or rapidly changing colours",
+        "Devices showing the wrong colours",
+        "SignalRGB not detecting devices"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Close Logitech G HUB / Gaming Software before using SignalRGB.",
+        "For regular SignalRGB use, uninstall Logitech G HUB / Gaming Software or stop it launching at startup."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Conflicting Programs",
+          "publisher": "SignalRGB documentation",
+          "type": "vendor",
+          "url": "https://docs.signalrgb.com/troubleshooting/software-conflicts/conflicting-programs/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "msi_center-signalrgb",
+      "products": [
+        "signalrgb",
+        "msi_center"
+      ],
+      "title": "SignalRGB and MSI Center / Mystic Light",
+      "mechanism": "RGB software requests direct access to a device's lighting controller. When two programs claim the same device, one wins and the other is blocked (SignalRGB documentation).",
+      "symptoms": [
+        "Devices not lighting up",
+        "Flickering or rapidly changing colours",
+        "Devices showing the wrong colours",
+        "SignalRGB not detecting devices"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Close MSI Center / Mystic Light before using SignalRGB.",
+        "For regular SignalRGB use, uninstall MSI Center / Mystic Light or stop it launching at startup."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Conflicting Programs",
+          "publisher": "SignalRGB documentation",
+          "type": "vendor",
+          "url": "https://docs.signalrgb.com/troubleshooting/software-conflicts/conflicting-programs/",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "nzxt_cam-openrgb",
+      "products": [
+        "nzxt_cam",
+        "openrgb"
+      ],
+      "title": "NZXT CAM and OpenRGB",
+      "mechanism": "NZXT says third-party RGB applications tend to conflict directly with CAM, and CAM needs exclusive access to the devices it controls.",
+      "symptoms": [
+        "CAM not detecting devices",
+        "'Communication to the device has failed' messages",
+        "Instability"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Use the RAM's own RGB software instead of a third-party app (NZXT's recommendation).",
+        "If you keep both, close the third-party app when using CAM."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Does the NZXT CAM software control RAM RGB?",
+          "publisher": "NZXT Support",
+          "type": "vendor",
+          "url": "https://support.nzxt.com/hc/en-us/articles/46234819749019-Does-the-NZXT-CAM-software-control-RAM-RGB",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "Identifying software conflicts with NZXT CAM devices",
+          "publisher": "NZXT Support",
+          "type": "vendor",
+          "url": "https://support.nzxt.com/hc/en-us/articles/48228772206107",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "nzxt_cam-signalrgb",
+      "products": [
+        "nzxt_cam",
+        "signalrgb"
+      ],
+      "title": "NZXT CAM and SignalRGB",
+      "mechanism": "NZXT says third-party RGB applications tend to conflict directly with CAM, and CAM needs exclusive access to the devices it controls.",
+      "symptoms": [
+        "CAM not detecting devices",
+        "'Communication to the device has failed' messages",
+        "Instability"
+      ],
+      "severity": "medium",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Use the RAM's own RGB software instead of a third-party app (NZXT's recommendation).",
+        "If you keep both, close the third-party app when using CAM."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Does the NZXT CAM software control RAM RGB?",
+          "publisher": "NZXT Support",
+          "type": "vendor",
+          "url": "https://support.nzxt.com/hc/en-us/articles/46234819749019-Does-the-NZXT-CAM-software-control-RAM-RGB",
+          "accessed": "2026-12-03"
+        },
+        {
+          "title": "Identifying software conflicts with NZXT CAM devices",
+          "publisher": "NZXT Support",
+          "type": "vendor",
+          "url": "https://support.nzxt.com/hc/en-us/articles/48228772206107",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "razer_synapse-signalrgb",
+      "products": [
+        "signalrgb",
+        "razer_synapse"
+      ],
+      "title": "SignalRGB and Razer Synapse / Chroma",
+      "mechanism": "RGB software requests direct access to a device's lighting controller. When two programs claim the same device, one wins and the other is blocked (SignalRGB documentation).",
+      "symptoms": [
+        "Devices not lighting up",
+        "Flickering or rapidly changing colours",
+        "Devices showing the wrong colours",
+        "SignalRGB not detecting devices"
+      ],
+      "severity": "low",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Close Razer Synapse / Chroma before using SignalRGB.",
+        "For regular SignalRGB use, uninstall Razer Synapse / Chroma or stop it launching at startup."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Conflicting Programs (older docs page naming SteelSeries Engine and Razer Synapse)",
+          "publisher": "SignalRGB documentation",
+          "type": "vendor",
+          "url": "https://docs.signalrgb.com/ru/troubleshooting/conflicting-programs",
+          "accessed": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "signalrgb-steelseries_gg",
+      "products": [
+        "signalrgb",
+        "steelseries_gg"
+      ],
+      "title": "SignalRGB and SteelSeries GG / Engine",
+      "mechanism": "RGB software requests direct access to a device's lighting controller. When two programs claim the same device, one wins and the other is blocked (SignalRGB documentation).",
+      "symptoms": [
+        "Devices not lighting up",
+        "Flickering or rapidly changing colours",
+        "Devices showing the wrong colours",
+        "SignalRGB not detecting devices"
+      ],
+      "severity": "low",
+      "affected_versions": "The source does not limit this to specific versions.",
+      "solutions": [
+        "Close SteelSeries GG / Engine before using SignalRGB.",
+        "For regular SignalRGB use, uninstall SteelSeries GG / Engine or stop it launching at startup."
+      ],
+      "evidence": "vendor_documented",
+      "sources": [
+        {
+          "title": "Conflicting Programs (older docs page naming SteelSeries Engine and Razer Synapse)",
+          "publisher": "SignalRGB documentation",
+          "type": "vendor",
+          "url": "https://docs.signalrgb.com/ru/troubleshooting/conflicting-programs",
+          "accessed": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "hardware_rules": [
+    {
+      "id": "icue-discrete-radeon",
+      "product": "icue",
+      "gpu_vendor": "amd",
+      "gpu_type": "discrete",
+      "title": "iCUE with a dedicated AMD Radeon graphics card",
+      "mechanism": "One user (this project's founder) had repeated crashes on a PC with a Sapphire Radeon RX 9070 XT that stopped after removing iCUE. The cause wasn't confirmed.",
+      "symptoms": [
+        "Black screens or full system crashes"
+      ],
+      "severity": "info",
+      "evidence": "single_user_report",
+      "solutions": [
+        "Only relevant if you're having crashes. Try closing iCUE for a few days and see if they stop.",
+        "If they do, please report it so this rule can be confirmed or removed."
+      ],
+      "sources": []
+    }
+  ]
+}

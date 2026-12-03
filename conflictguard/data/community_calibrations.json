@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "notes": "Community colour calibration. Each sample is the [red, green, blue] percentages one user found make the device look like the same white as their other parts. Values are relative to that user's other devices, so they work best when most of your parts are listed. Add yours with 'Share my colour settings' and a GitHub pull request; see docs/community-calibration.md.",
+  "devices": {
+    "asus rog strix x870 a gaming wifi": {
+      "samples": [
+        [
+          28.24,
+          18.82,
+          15.29
+        ]
+      ],
+      "reports": 1
+    },
+    "sapphire radeon rx 9070 xt pure": {
+      "samples": [
+        [
+          25.1,
+          25.1,
+          33.33
+        ]
+      ],
+      "reports": 1
+    },
+    "ene dram": {
+      "samples": [
+        [
+          33.33,
+          33.33,
+          33.33
+        ],
+        [
+          26.67,
+          26.67,
+          26.67
+        ]
+      ],
+      "reports": 1,
+      "note": "'ENE DRAM' is the name of the RGB controller chip used by several RAM brands, so this entry is less specific than a model name. Both samples come from one PC with two sticks."
+    },
+    "lian li uni hub sl infinity": {
+      "samples": [
+        [
+          100.0,
+          60.78,
+          30.59
+        ]
+      ],
+      "reports": 1
+    }
+  }
+}

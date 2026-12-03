@@ -1,0 +1,79 @@
+# Builds a release on GitHub's servers when a version tag (for example v1.1.0)
+# is pushed. Publishes the installer, a zip of the app, SHA256SUMS.txt and
+# build provenance attestations, as a DRAFT release for you to check first.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    permissions:
+      contents: write        # create the draft release
+      id-token: write        # sign the provenance attestation
+      attestations: write
+    env:
+      PYTHONHASHSEED: "0"
+      SOURCE_DATE_EPOCH: "1796256000"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+
+      - name: Install pinned build tools
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements-build.txt pytest==9.1.1
+          python -m pip freeze > requirements-lock.txt
+
+      - name: Run the tests
+        run: python -m pytest -q
+
+      - name: Build Conflict Guard.exe
+        run: python -m PyInstaller --clean --noconfirm --distpath dist --workpath build packaging\conflictguard.spec
+
+      - name: Build the installer
+        shell: pwsh
+        run: |
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress }
+          & $iscc /Q packaging\installer.iss
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+
+      - name: Zip the app and write checksums
+        shell: pwsh
+        run: |
+          $v = "${{ github.ref_name }}".TrimStart("v")
+          New-Item -ItemType Directory -Force release | Out-Null
+          Compress-Archive -Path "dist\Conflict Guard\*" -DestinationPath "release\ConflictGuard-$v-portable.zip"
+          Copy-Item dist\installer\*.exe release\
+          Copy-Item requirements-lock.txt release\
+          Get-ChildItem release -File | Get-FileHash -Algorithm SHA256 |
+            ForEach-Object { $_.Hash.ToLower() + "  " + (Split-Path $_.Path -Leaf) } |
+            Set-Content -Encoding ascii release\SHA256SUMS.txt
+
+      # Kept so a signing service (SignPath) can pick up the unsigned files later.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unsigned-release
+          path: release/
+
+      - uses: actions/attest-build-provenance@v3
+        with:
+          subject-path: |
+            release/*.exe
+            release/*.zip
+
+      - name: Create a draft release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${{ github.ref_name }}" release\* --draft --title "Conflict Guard ${{ github.ref_name }}" --notes "See CHANGELOG.md. Check downloads with SHA256SUMS.txt or: gh attestation verify <file> --repo ${{ github.repository }}"

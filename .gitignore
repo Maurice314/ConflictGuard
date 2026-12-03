@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv*/
+build/
+dist/
+Output/
+*.spec.bak
+build_log.txt
+SHA256SUMS.txt
+requirements-lock.txt

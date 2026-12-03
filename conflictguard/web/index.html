@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conflict Guard</title>
+<link rel="icon" type="image/png" href="/icon.png">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side" aria-label="Sections">
+    <div class="brand"><img src="/icon.png" alt="">Conflict Guard</div>
+    <button class="nav" data-page="dashboard" aria-current="page">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/></svg>
+      Dashboard</button>
+    <button class="nav" data-page="conflicts">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2 L5 14 H12 L11 22 L19 10 H12 Z"/></svg>
+      Conflict Scanner<span class="count" id="navConflictCount" hidden></span></button>
+    <button class="nav" data-page="crashes">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12 H7 L10 4 L14 20 L17 12 H21"/></svg>
+      Crash Detective</button>
+    <button class="nav" data-page="rgb">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="9" r="5"/><circle cx="15" cy="9" r="5"/><circle cx="12" cy="15" r="5"/></svg>
+      RGB Studio</button>
+    <button class="nav" data-page="community">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20 C3.5 15.5 14.5 15.5 15.5 20"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5 C19 14.5 21 16 21.5 19"/></svg>
+      Community</button>
+    <div class="side-foot">
+      <span class="local-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10 V7 a4 4 0 0 1 8 0 V10"/></svg>Runs only on this PC</span>
+      <span id="versionLabel">Conflict Guard</span>
+    </div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <section id="page-dashboard"></section>
+    <section id="page-conflicts" hidden></section>
+    <section id="page-crashes" hidden></section>
+    <section id="page-rgb" hidden></section>
+    <section id="page-community" hidden></section>
+  </main>
+</div>
+<div class="overlay" id="modal" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" id="modalBody"></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>
