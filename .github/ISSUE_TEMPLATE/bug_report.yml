@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in Conflict Guard doesn't work or shows something wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! Please don't post personal details (your name, email, serial numbers or anything private from logs).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Which section?
+      options:
+        - Dashboard
+        - Conflict Scanner
+        - Crash Detective
+        - RGB Studio
+        - Community
+        - Installing or starting the app
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Conflict Guard version
+      placeholder: "1.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error log (optional)
+      description: |
+        If there is one, paste the newest part of %LOCALAPPDATA%\ConflictGuard\error_log.txt. Check it for anything private first.
+      render: text

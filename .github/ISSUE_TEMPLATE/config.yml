@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/Maurice314/ConflictGuard/discussions
+    about: Ask how something works, share your setup, or suggest an idea.
+  - name: Security problem
+    url: https://github.com/Maurice314/ConflictGuard/blob/main/SECURITY.md
+    about: Please read how to report security issues privately instead of opening a public issue.

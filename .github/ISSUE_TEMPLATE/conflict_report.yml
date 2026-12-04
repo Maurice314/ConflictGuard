@@ -1,0 +1,58 @@
+name: Conflict report
+description: Two programs that interfere with each other and should be in the conflict database.
+labels: ["conflict report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every conflict in Conflict Guard needs a **real source anyone can check**, such as vendor documentation, a support article or a developer's post. Reports without a source can't be added to the database. See [the database format](https://github.com/Maurice314/ConflictGuard/blob/main/docs/conflict-database.md).
+  - type: input
+    id: program_a
+    attributes:
+      label: First program
+      placeholder: "e.g. Corsair iCUE 5"
+    validations:
+      required: true
+  - type: input
+    id: program_b
+    attributes:
+      label: Second program
+      placeholder: "e.g. ASUS Armoury Crate"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What goes wrong when both are installed or running?
+      placeholder: "e.g. RGB flickers, fans stop responding, crashes"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Source links
+      description: One or more https links that document the conflict. Say who published each one.
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: What kind of source is it?
+      options:
+        - Vendor documentation or support (vendor_documented)
+        - A developer of one of the programs, on record (developer_forum)
+        - Several independent user reports (community_reports)
+        - Only my own experience (single_user_report)
+    validations:
+      required: true
+  - type: input
+    id: processes
+    attributes:
+      label: Process names (optional)
+      description: Exact names from Task Manager > Details, only if you're sure.
+      placeholder: "iCUE.exe, ArmouryCrate.exe"
+  - type: textarea
+    id: fix
+    attributes:
+      label: How to fix it (optional)
+      description: What the source says to do.
